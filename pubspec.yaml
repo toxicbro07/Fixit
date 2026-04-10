@@ -1,0 +1,18 @@
+name: FIXIT
+description: A new Flutter project
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.12.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  riverpod: ^2.0.0
+  firebase_core: ^2.0.0
+  go_router: ^5.0.0
+  http: ^0.15.0
+
+flutter:
+  uses-material-design: true
